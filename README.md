@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Muhammad Ahmad</h1>
 <h3 align="center">A passionate Software Enginner</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muhammad-ahmad-shaukat" alt="muhammad-ahmad-shaukat" /></a> </p>
 
 - 🌱 I’m currently learning **React Native**
 
